@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi there, I am Enrico! ☜(ﾟヮﾟ☜) 
 
-<!--
-**EnricoTurato/EnricoTurato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am fourth year Ph.D. Student in Physics @LundUniversity 🔬.
 
-Here are some ideas to get you started:
+I am an uncurable curious, with strong background in experimental physics. Currently I work with fluid dynamics and microfluidics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have a bachelor's in physics and a Master's in experimental physics of matter.
+
+I have gradually fallen in love with evolutionary biology, too... but that is outside work.
+
+My skills
+🐍 Python
+🔬Research and Engineering (Google Scholar)
+📷Image Analysis
+
+🙌Connect with me
+LinkedIn
+Instagram
